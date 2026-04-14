@@ -1,0 +1,2 @@
+# bulgar_weaponshop_fivem_config_example
+bulgar_weaponshop_fivem_config_example
